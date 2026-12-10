@@ -10,9 +10,9 @@ const profil = {
   minat: ["Desain", "Programming", "Konten Kreator", "Belajar hal baru"],
   statistik: [
     { label: "Skill", val: 23 },
-    { label: "Kreatifitas", val: 63 },
+    { label: "Kreatifitas", val: 51 },
     { label: "Ambisi", val: 42 },
-    { label: "Kepintaran", val: 62 }
+    { label: "Keterampilan", val: 42 }
   ],
   proyek: [
     { label: "COMING SOON", judul: "Coming Soon", desc: "Proyek saya masih dalam pengerjaan. Nantikan segera!", tombol: "", url: "" }
