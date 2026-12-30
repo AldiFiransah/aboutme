@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Aldi Firansah Saputra — Portofolio</title>
+  <meta name="description" content="Portofolio resmi Aldi Firansah Saputra — Mahasiswa, Desainer, Programmer & Konten Kreator dari Lampung." />
+  <meta property="og:title" content="Aldi Firansah Saputra — Portofolio" />
+  <meta property="og:description" content="Mahasiswa, Desainer, Programmer & Konten Kreator dari Lampung. Lihat proyek, skill, dan tautan sosial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="foto.jpg" />
+  <meta name="theme-color" content="#07060d" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c0a17' stroke='%238b2cf5' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3EAF%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- Navigasi Utama -->
+  <nav class="navbar" aria-label="Navigasi utama">
+    <a href="#home" class="brand">
+      <span class="brand-badge" id="brandBadge">AF</span>
+      <span class="brand-name" id="brandName">Aldi Firansah Saputra</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#prestasi">Prestasi</a>
+      <a href="#sosial">Sosial</a>
+    </div>
+    <a href="#sosial" class="nav-cta">Hubungi</a>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <header id="home" class="hero">
+      <div class="hero-content reveal">
+        <div class="pill-tag">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span id="heroTag">Mahasiswa · Lampung</span>
+        </div>
+        <h1 class="hero-title" id="heroName">Aldi Firansah Saputra</h1>
+        <p class="hero-role" id="heroRole">Desainer, Programmer &amp; Konten Kreator</p>
+        <p class="hero-bio" id="heroBio"></p>
+        <div class="hero-actions">
+          <a href="#proyek" class="btn btn-primary">
+            Lihat Proyek
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <button type="button" class="btn btn-ghost" id="copyEmailHero">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Salin Email
+          </button>
+        </div>
+      </div>
+
+      <div class="id-card-wrap reveal">
+        <div class="id-card" id="tiltCard">
+          <div class="id-card-top">
+            <span>PORTOFOLIO</span>
+            <span class="id-chip" id="idYear">ID: 2026</span>
+          </div>
+          <div class="id-avatar" id="idAvatar"></div>
+          <div class="id-meta">
+            <div class="id-name" id="idName">ALDI FIRANSAH SAPUTRA</div>
+            <div class="id-role" id="idRole">Mahasiswa · Lampung</div>
+          </div>
+          <div class="id-shine" aria-hidden="true"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TENTANG (BENTO GRID) -->
+    <section id="tentang" class="section">
+      <div class="section-head reveal">
+        <span class="section-dot" aria-hidden="true"></span>
+        <h2>Tentang</h2>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card bento-about reveal">
+          <h3>Tentang Saya</h3>
+          <p class="bento-bio" id="aboutBio"></p>
+          <div class="chip-list" id="interestTags"></div>
+        </article>
+
+        <article class="bento-card bento-stats reveal">
+          <h3>Statistik</h3>
+          <div id="statsList"></div>
+        </article>
+
+        <article class="bento-card bento-stack reveal">
+          <h3>Tech Stack &amp; Tools</h3>
+          <div class="stack-grid" id="stackList"></div>
+        </article>
+
+        <article class="bento-card bento-edu reveal">
+          <h3>Pendidikan &amp; Status</h3>
+          <div id="eduContent"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek" class="section">
+      <div class="section-head-row reveal">
+        <div class="section-head">
+          <span class="section-dot" aria-hidden="true"></span>
+          <h2>Proyek Unggulan</h2>
+        </div>
+        <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter proyek"></div>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- PRESTASI -->
+    <section id="prestasi" class="section">
+      <div class="section-head reveal">
+        <span class="section-dot" aria-hidden="true"></span>
+        <h2>Prestasi</h2>
+      </div>
+      <div id="prestasiContainer" class="reveal"></div>
+    </section>
+
+    <!-- SOSIAL -->
+    <section id="sosial" class="section">
+      <div class="section-head-row reveal">
+        <div class="section-head">
+          <span class="section-dot" aria-hidden="true"></span>
+          <h2>Sosial</h2>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="copyEmailSocial">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Salin Email
+        </button>
+      </div>
+      <div class="social-grid" id="socialGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="footYear">2026</span> <span id="footName">Aldi Firansah Saputra</span></p>
+    <a href="#home" class="back-top">Kembali ke Atas ↑</a>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail proyek">×</button>
+      <div class="modal-preview" id="modalPreview"></div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="badge" id="modalBadge"></span>
+          <span class="modal-date" id="modalDate"></span>
+        </div>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-section" id="modalFeaturesWrap">
+          <h4>Fitur Utama</h4>
+          <ul id="modalFeatures"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Teknologi</h4>
+          <div class="chip-list" id="modalTech"></div>
+        </div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
