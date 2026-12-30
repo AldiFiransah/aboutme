@@ -14,11 +14,10 @@ const profil = {
   idTahun: "2026",
   email: "aldifiransahsaputra04@gmail.com",
 
-  // Ganti nama file foto profil di sini (taruh filenya di folder yang sama dengan index.html).
-  // Contoh: "foto.jpg" atau "img/profil.png". Kosongkan ("") jika ingin pakai siluet bawaan.
+  // Masukkan HANYA link URL gambar atau nama file lokal (tanpa tag <img>)
   foto: "foto.jpg",
 
-  bio: "Mahasiswa dari Lampung yang gemar mengeksplorasi dunia desain, pemrograman, dan pembuatan konten digital.",
+  bio: "Saya seorang mahasiswa Universitas Lampung angkatan 2025 jurusan Ilmu Komputer. Saya masih belum memiliki prestasi, namun saya memiliki proyek yang bisa dicoba semua orang.",
 
   minat: ["Desain", "Programming", "Konten Kreator", "Belajar hal baru"],
 
@@ -41,17 +40,12 @@ const profil = {
   ],
 
   pendidikan: {
-    status: "Mahasiswa Aktif",
-    lokasi: "Lampung, Indonesia",
+    status: "Mahasiswa Ilmu Komputer (2025)",
+    lokasi: "Universitas Lampung",
     fokus: "Sedang mendalami Web Development, Pengolahan Citra, dan Desain UI."
   },
 
-  /* ===== BAGIAN 3: UBAH DAFTAR PROYEK & GAMBAR THUMBNAIL =====
-   * - `gambar`: path gambar screenshot beranda web (misal "img/preview-aboutme.jpg").
-   *   Jika file belum ada, otomatis menampilkan preview UI bawaan (`fallback`).
-   * - `kategori`: "Web" atau "Aplikasi" (dipakai untuk filter).
-   * - `demoUrl`: kosongkan ("") jika belum di-deploy ke GitHub Pages / hosting.
-   */
+  /* ===== BAGIAN 3: UBAH DAFTAR PROYEK & GAMBAR THUMBNAIL ===== */
   proyek: [
     {
       judul: "Percobaan membuat portofolio",
@@ -82,7 +76,6 @@ const profil = {
         "Transformasi geometri, morfologi citra, serta DCT/RLE/Huffman"
       ],
       teknologi: ["HTML5", "CSS3", "JavaScript", "Canvas API"],
-      // Taruh screenshot asli di folder img/ dengan nama preview-pixellab.jpg untuk mengganti mockup bawaan
       gambar: "img/preview-pixellab.jpg",
       fallback: "pixellab",
       demoUrl: "",
@@ -100,7 +93,6 @@ const profil = {
         "Dibangun dan diuji di Arch Linux"
       ],
       teknologi: ["JavaScript", "Python", "Textual", "PyQt6"],
-      // Taruh screenshot asli di folder img/ dengan nama preview-spotify-mini.jpg untuk mengganti mockup bawaan
       gambar: "img/preview-spotify-mini.jpg",
       fallback: "spotify",
       demoUrl: "",
@@ -108,15 +100,7 @@ const profil = {
     }
   ],
 
-  /* ===== BAGIAN 4: TAMBAH PRESTASI =====
-   * Biarkan kosong ([]) untuk menampilkan pesan "Belum ada prestasi saat ini".
-   * Contoh saat sudah ada prestasi:
-   * {
-   *   tahun: "2027",
-   *   judul: "Juara 1 Lomba Desain Web",
-   *   keterangan: "Diselenggarakan oleh ..."
-   * }
-   */
+  /* ===== BAGIAN 4: TAMBAH PRESTASI ===== */
   prestasi: [],
 
   /* ===== BAGIAN 5: UBAH LINK SOSIAL MEDIA ===== */
@@ -226,7 +210,7 @@ $("#aboutBio").textContent = profil.bio;
 $("#footName").textContent = profil.nama;
 $("#footYear").textContent = new Date().getFullYear();
 
-// Foto profil dengan fallback otomatis ke siluet jika foto.jpg belum tersedia
+// Foto profil dengan fallback otomatis ke siluet jika gambar gagal dimuat
 const avatarBox = $("#idAvatar");
 if (profil.foto) {
   const img = new Image();
